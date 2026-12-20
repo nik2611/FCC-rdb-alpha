@@ -300,3 +300,4 @@ echo for the freeCodeCamp bash lessons >> README.md
 more README.md
 CD ..
 cd ..
+ls --color=auto
