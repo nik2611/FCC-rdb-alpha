@@ -171,3 +171,6 @@ git branch -vv
 git remote -v
 cd website/
 ls --color=auto
+echo "hello terminal"
+echo hello terminal
+echo hello website
