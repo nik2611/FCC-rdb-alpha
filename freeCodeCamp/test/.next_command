@@ -104,3 +104,19 @@ cd test/
 pwd
 ls --color=auto
 cd ..
+cd ..
+git remote -v
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git remote add origin https://github.com/nik2611/FCC-rdb-alpha
+git remote -v
+git status
+cd ..
+cd ..
+ls --color=auto
+cd workspace/project/
+git push -u origin master:main
+setxkbmap -query
+__vsc_prompt_cmd_original
+cd freeCodeCamp/
+ls --color=auto
