@@ -163,3 +163,4 @@ ls --color=auto
 cls
 clear
 mkdir website
+ls --color=auto
