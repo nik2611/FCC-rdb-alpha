@@ -170,3 +170,4 @@ git push origin --delete main
 git branch -vv
 git remote -v
 cd website/
+ls --color=auto
