@@ -175,3 +175,4 @@ echo "hello terminal"
 echo hello terminal
 echo hello website
 touch index.html
+touch styles.css
