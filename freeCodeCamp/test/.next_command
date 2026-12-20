@@ -157,3 +157,5 @@ ls --color=auto
 cd ..
 ls --color=auto
 cd ..
+ls --color=auto
+cd ../..
