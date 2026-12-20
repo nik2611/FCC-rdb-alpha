@@ -308,3 +308,4 @@ cp --help
 __vsc_prompt_cmd_original
 cp -r website-boilerplate/ toms-website
 ls --color=auto
+find toms-website/
