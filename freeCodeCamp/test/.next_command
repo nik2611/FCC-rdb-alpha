@@ -162,3 +162,4 @@ cd ../..
 ls --color=auto
 cls
 clear
+mkdir website
